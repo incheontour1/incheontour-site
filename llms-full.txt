@@ -15,7 +15,7 @@
 - [인천여행](https://www.incheontour.or.kr/travel): 명소 47곳 (지역·테마 필터)
 - [여행정보](https://www.incheontour.or.kr/info): 발간물 10종 PDF, 가이드북 웹 열람, 시티투어, 관광안내소 11곳, 교통
 - [인천관광지도](https://www.incheontour.or.kr/map): 명소·안내소 인터랙티브 지도
-- [콘텐츠](https://www.incheontour.or.kr/contents): 공식 유튜브 ‘줌인천’ 영상 10편 (풀영상·쇼츠) + 한국관광공사 VISITKOREA 인천 추천 영상 9편 (출처 표기·임베드)
+- [콘텐츠](https://www.incheontour.or.kr/contents): 공식 유튜브 ‘줌인천’ 영상 10편 (풀영상·쇼츠) + 한국관광공사 VISITKOREA 인천 추천 영상 27편 (출처 표기·임베드)
 - [콜라보](https://www.incheontour.or.kr/collab): 8대 협업 분야와 제안 방법
 - [알림마당](https://www.incheontour.or.kr/news): 공지·언론보도·문의
 - [전체 본문 (llms-full.txt)](https://www.incheontour.or.kr/llms-full.txt)
@@ -148,6 +148,24 @@
 - [✈️ A new photo spot at Incheon Airport! Discover the beauty of traditional Korean lanterns ✨](https://www.youtube.com/shorts/PCF-8SbFmrE) — 쇼츠 · 2026-12-07 · 출처: 한국관광공사 VISITKOREA: 인천국제공항 제1여객터미널 밀레니엄홀 연말 특별전 — 전통 등불·십장생과 ‘호랑이와 까치’ 디지털 아트 (2026.11.2~2027.1.31, 24시간 무료 관람).
 - [Are you departing from Incheon International Airport? ✈️](https://www.youtube.com/shorts/JODJIldUWkg) — 쇼츠 · 2026-06-22 · 출처: 한국관광공사 VISITKOREA: 출국 전 인천국제공항 한국전통문화센터에서 만나는 전통 공연·전시·공예 체험 — 제1·2여객터미널과 탑승동에서 운영.
 - [Escape to Korea - BETTER RUN](https://www.youtube.com/shorts/kZsCQGVKtiA) — 쇼츠 · 출처: 한국관광공사 VISITKOREA: 넷플릭스 ‘오징어 게임’ 협업 캠페인 쇼츠 — 인천 무의도 등 한국 곳곳을 달리는 탈출기 하이라이트.
+- [텐션 Never Die🔥권또또쌤과 트리플에스(tripleS) 학생들, 강화도에서 보물을 찾다?!⭐️ | 고향극장 Ep.11 강화도 수학여행 | 강화루지, 전등사, 여행꿀팁](https://www.youtube.com/watch?v=ZrK5tLSmhm0) — 영상 · 2026-11-25 · 출처: 한국관광공사TV: 디지털 관광주민증으로 강화도 여행을 알차게 — 강화루지·전등사를 찾은 트리플에스의 수학여행 (고향극장 Ep.11).
+- [모던걸로 변신한 tripleS(트리플에스)의 차이나타운 필먹템 뿌수기💥 | 자전걸 EP. 05 인천 차이나타운 | 개화기 의상 체험, 디저트, 맛집](https://www.youtube.com/watch?v=VvjZSKmSx8I) — 영상 · 2025-12-24 · 출처: 한국관광공사TV: 개화기 의상을 입고 전동차로 둘러보는 인천 차이나타운 맛집·디저트 여행 (자전걸 EP.05).
+- [인천공항에서 케이팝 아이돌이 될 수 있는 곳? 직접 가봤습니다ㅣ Ep.06 공노비 인천공항 알바 ㅣTXT(투바투), 세븐틴, 아이브, 투어스, 블랙핑크 l 하이커그라운드](https://www.youtube.com/watch?v=bsG1rTth12I) — 영상 · 2025-07-23 · 출처: 한국관광공사TV: 입국하자마자 K-팝을 만나는 인천공항 ‘하이커 스테이션’ 일일 알바 체험.
+- [6월 여행도 무조건 여기로💯 | 싸우지 마세요🔥 인천엔 다 있으니까! 1박 2일 인천 여행 총정리🍯](https://www.youtube.com/watch?v=-iwQ0XPTq9U) — 영상 · 2023-05-10 · 출처: 한국관광공사TV: 석모도 미네랄온천·보문사·화개정원·대룡시장부터 파라다이스시티·개항로·송도 센트럴파크·청라호수공원까지 — 인천 여행지 베스트 10.
+- [권은비와 함께하는 인천여행 브이로그😍 차이나타운부터 송도 문보트까지 인천 당일치기 여행소개✨](https://www.youtube.com/watch?v=Kh3SZ7uRisY) — 영상 · 2022-10-07 · 출처: 한국관광공사TV: 차이나타운·제물포구락부·아트플랫폼에서 송도 센트럴파크 문보트까지, 권은비의 인천 당일치기 코스.
+- [[인천여행] 짜장면만 먹고 오기에는 너무 아까운 인천을 200% 즐기는 방법 #스마트관광도시 #인천 #인천여행](https://www.youtube.com/watch?v=P8Nn2E5A6ZU) — 영상 · 2021-12-02 · 출처: 한국관광공사TV: AR·VR 콘텐츠, AI 추천 코스, 스마트 모빌리티로 즐기는 국내 1호 스마트관광도시 인천.
+- [[속보🔥] 허영지 인천에서 쓰레기 줍다 혈압💉올라... 비양심 여행객들에게 분노🔥 l 전기차(아이오닉5) 타고 떠난 착한 인천 여행ㅣ영G의 ESG](https://www.youtube.com/watch?v=nseqHpDFY2s) — 영상 · 2021-10-01 · 출처: 한국관광공사TV: 플라스틱·쓰레기·탄소 배출 없는 착한 여행 — 을왕리 비치코밍과 전기차로 떠난 인천 ESG 여행.
+- [(4K, 국뽕주의) 외국인들한테 보여줬더니 감탄사 연발한 영상ㅣ한국관광공사 환승여행 인천-서울편](https://www.youtube.com/watch?v=5VxYrmnwQiA) — 영상 · 2020-12-24 · 출처: 한국관광공사TV: 한국관광공사 ‘환승관광 활성화’ 영상 — 인천공항 스톱오버로 즐기는 인천·서울.
+- [tripleS(트리플에스) 나경X서연과 함께 개화기로 떠나 볼 사람~?](https://www.youtube.com/shorts/cDd5vBt8-TY) — 쇼츠 · 2025-12-31 · 출처: 한국관광공사TV: 개항장·청일조계지·한중원을 개화기 감성으로 걷는 트리플에스 쇼츠.
+- [트리플에스가 알려주는 차이나타운 필수 코스 #트리플에스](https://www.youtube.com/shorts/0PgCfzn9GvQ) — 쇼츠 · 2025-12-31 · 출처: 한국관광공사TV: 트리플에스가 알려주는 인천 차이나타운 겨울 간식과 필수 코스.
+- [뭔가 잘못된(?) 램프🧞‍♂️찾기 미션 #트리플에스 #인천여행](https://www.youtube.com/shorts/yKeU70_XNDQ) — 쇼츠 · 2025-12-18 · 출처: 한국관광공사TV: 백짜장·찹쌀탕수육과 함께한 차이나타운 히든 미션.
+- [이대로만 따라가면 차이나타운 여행 성~공✨ #트리플에스 #인천여행](https://www.youtube.com/shorts/ZuK9bbFZme0) — 쇼츠 · 2025-12-18 · 출처: 한국관광공사TV: 따라만 하면 되는 인천 차이나타운 여행 코스.
+- [노을은 노을종](https://www.youtube.com/shorts/vu1o3Up1lxM) — 쇼츠 · 2023-12-30 · 출처: 한국관광공사TV: 인천 노을 명소를 담은 한국관광공사 쇼츠.
+- [인천 강화도 당일치기 코스🕺](https://www.youtube.com/shorts/oa0gDaZnHI8) — 쇼츠 · 2023-05-16 · 출처: 한국관광공사TV: 바다·산·전망대를 잇는 강화도 당일치기 코스.
+- [대충 찍어도 인생샷 건지는 인천 핫플 📷✨ #shorts #인천밤에가볼만한곳](https://www.youtube.com/shorts/pf0wxCC7Q-g) — 쇼츠 · 2023-03-29 · 출처: 한국관광공사TV: 야간관광특화도시 숏폼 공모전 최우수상 — 인천 야경 인생샷 명소.
+- [59초 만에 보는 인천 야경 😎 #인천밤에가볼만한곳 #야간관광특화도시](https://www.youtube.com/shorts/G3V2KRSA98Y) — 쇼츠 · 2023-03-29 · 출처: 한국관광공사TV: 야간관광특화도시 숏폼 공모전 대상 — 59초로 보는 인천 야경.
+- [반짝반짝⭐ 인천 야경 핫플 7 #shorts #야간관광특화도시 #인천여행](https://www.youtube.com/shorts/iEnJcAhA7Uk) — 쇼츠 · 2023-03-29 · 출처: 한국관광공사TV: 야간관광특화도시 숏폼 공모전 우수상 — 인천 야경 핫플 7곳.
+- [권은비와 떠나는 1분 인천여행 🙆‍♂️ #shorts](https://www.youtube.com/shorts/eDCWb-EBjQA) — 쇼츠 · 2022-10-12 · 출처: 한국관광공사TV: 권은비 인천여행 브이로그를 1분으로 요약한 쇼츠.
 
 ## 공식 발간물 (PDF)
 - [인천관광가이드북 2026](https://www.incheontour.or.kr/assets/docs/incheon_guidebook_2026.pdf): 인천 9경, 지역별 명소, 섬 여행, 교통·숙박·안내소까지 한 권에 (2026.07)
