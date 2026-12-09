@@ -833,3 +833,6 @@ a:hover>.vthumb .pl,.vthumb:hover .pl{transform:scale(1.08)}
 .vcap .vsrc a{color:inherit;text-decoration:underline}
 .c-credit{font-size:.84rem;color:var(--c-muted);background:var(--c-bg-soft,#F4F7FC);border-left:3px solid var(--c-primary);border-radius:8px;padding:10px 14px;margin:-6px 0 18px;line-height:1.6}
 .c-credit a{color:var(--c-primary);font-weight:700;margin-left:4px;white-space:nowrap}
+.pk-sgrid{margin-top:28px}
+.pk-sgrid:empty{display:none}
+.scard .vsrc{font-size:.8rem;font-weight:700;color:var(--c-primary);margin-top:-4px}

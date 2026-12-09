@@ -79,7 +79,7 @@ const attraction = p => {
     touristType: p.themes.includes('family') ? '가족여행' : undefined };
 };
 const tic = x => ({ '@type': 'TouristInformationCenter', name: ko(x.n), alternateName: en(x.n), telephone: x.tel || undefined, description: `운영시간 ${x.h}`, geo: { '@type': 'GeoCoordinates', latitude: x.lat, longitude: x.lng }, address: { '@type': 'PostalAddress', addressRegion: '인천광역시', addressCountry: 'KR' } });
-const videoLD = v => ({ '@type': 'VideoObject', '@id': `${SITE}/contents#v-${v.id}`, name: v.t, description: v.d || v.t, thumbnailUrl: [`https://i.ytimg.com/vi/${v.id}/maxresdefault.jpg`, `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`], uploadDate: v.at, duration: v.dur, embedUrl: `https://www.youtube-nocookie.com/embed/${v.id}`, contentUrl: v.type === 'short' ? `https://www.youtube.com/shorts/${v.id}` : `https://www.youtube.com/watch?v=${v.id}`, inLanguage: v.src ? 'en' : 'ko', publisher: v.src && SRCS[v.src] ? { '@type': 'Organization', name: SRCS[v.src].org || SRCS[v.src].name, url: SRCS[v.src].url } : { '@id': `${SITE}/#org` }, isFamilyFriendly: true });
+const videoLD = v => ({ '@type': 'VideoObject', '@id': `${SITE}/contents#v-${v.id}`, name: v.t, description: v.d || v.t, thumbnailUrl: [`https://i.ytimg.com/vi/${v.id}/maxresdefault.jpg`, `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`], ...(v.at ? { uploadDate: v.at } : {}), ...(v.dur ? { duration: v.dur } : {}), embedUrl: `https://www.youtube-nocookie.com/embed/${v.id}`, contentUrl: v.type === 'short' ? `https://www.youtube.com/shorts/${v.id}` : `https://www.youtube.com/watch?v=${v.id}`, inLanguage: v.src ? 'en' : 'ko', publisher: v.src && SRCS[v.src] ? { '@type': 'Organization', name: SRCS[v.src].org || SRCS[v.src].name, url: SRCS[v.src].url } : { '@id': `${SITE}/#org` }, isFamilyFriendly: true });
 const faqLD = () => ({ '@type': 'FAQPage', '@id': `${SITE}/#faq`, mainEntity: FAQ.map(f => ({ '@type': 'Question', name: ko(f.q), acceptedAnswer: { '@type': 'Answer', text: ko(f.a) } })) });
 function graphFor(key) {
   const g = [ORG, WEBSITE];
@@ -307,7 +307,7 @@ ${byRegion.map(({ r, ps }) => `### ${ko(r.n)} (${en(r.n)})\n${ps.map(p => `- [${
 ${TICS.map(x => `- ${ko(x.n)} — ${x.tel || '전화 확인 필요'} · ${x.h}`).join('\n')}
 
 ## 공식 유튜브 영상 (줌인천 @zoomincheon)
-${VIDS.map(v => `- [${v.t}](${v.type === 'short' ? `https://www.youtube.com/shorts/${v.id}` : `https://www.youtube.com/watch?v=${v.id}`}) — ${v.type === 'short' ? '쇼츠' : '영상'} · ${v.at.slice(0, 10)}${v.src && SRCS[v.src] ? ` · 출처: ${SRCS[v.src].name}` : ''}: ${v.d || ''}`).join('\n')}
+${VIDS.map(v => `- [${v.t}](${v.type === 'short' ? `https://www.youtube.com/shorts/${v.id}` : `https://www.youtube.com/watch?v=${v.id}`}) — ${v.type === 'short' ? '쇼츠' : '영상'}${v.at ? ' · ' + v.at.slice(0, 10) : ''}${v.src && SRCS[v.src] ? ` · 출처: ${SRCS[v.src].name}` : ''}: ${v.d || ''}`).join('\n')}
 
 ## 공식 발간물 (PDF)
 ${BOOKS.map(b => `- [${ko(b.n)}](${SITE}/assets/docs/${b.file}): ${strip(ko(b.d))}`).join('\n')}

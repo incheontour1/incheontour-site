@@ -15,7 +15,7 @@
 - [인천여행](https://www.incheontour.or.kr/travel): 명소 47곳 (지역·테마 필터)
 - [여행정보](https://www.incheontour.or.kr/info): 발간물 10종 PDF, 가이드북 웹 열람, 시티투어, 관광안내소 11곳, 교통
 - [인천관광지도](https://www.incheontour.or.kr/map): 명소·안내소 인터랙티브 지도
-- [콘텐츠](https://www.incheontour.or.kr/contents): 공식 유튜브 ‘줌인천’ 영상 10편 (풀영상·쇼츠) + 한국관광공사 VISITKOREA 인천 추천 영상 3편 (출처 표기·임베드)
+- [콘텐츠](https://www.incheontour.or.kr/contents): 공식 유튜브 ‘줌인천’ 영상 10편 (풀영상·쇼츠) + 한국관광공사 VISITKOREA 인천 추천 영상 7편 (출처 표기·임베드)
 - [콜라보](https://www.incheontour.or.kr/collab): 8대 협업 분야와 제안 방법
 - [알림마당](https://www.incheontour.or.kr/news): 공지·언론보도·문의
 - [전체 본문 (llms-full.txt)](https://www.incheontour.or.kr/llms-full.txt)
@@ -141,7 +141,11 @@
 - [비하인드 인천 영종도 |  #마아성 #Jaden #핸섬차 # 클린관광](https://www.youtube.com/shorts/Aa4YS_yhUrQ) — 쇼츠 · 2025-07-16: 마아성·제이든·핸섬차의 영종도 클린관광 촬영 비하인드.
 - [Escape to Korea – BETTER RUN #ImagineYourKorea #Netflix #squidgame](https://www.youtube.com/watch?v=e5-oRxq868Y) — 영상 · 2025-07-03 · 출처: 한국관광공사 VISITKOREA: 넷플릭스 ‘오징어 게임’ 시즌3와 함께한 한국관광공사 캠페인. 인천 무의도 등 한국 곳곳을 달리는 탈출기.
 - [Feel the Rhythm of Korea – INCHEON](https://www.youtube.com/watch?v=bAPnOQD20pk) — 영상 · 2022-05-20 · 출처: 한국관광공사 VISITKOREA: 월미도 테마파크, 강화 갯벌, 송도센트럴파크와 리조트까지 — 대한민국의 관문 인천의 매력을 이현의 ‘Just Play (Incheon)’와 함께 담은 한국관광공사 영상.
+- [[Play Together in Korea - 인천 (with 애니메이션크루)]](https://www.youtube.com/watch?v=4X_0Vzrdah8) — 영상 · 출처: 한국관광공사 VISITKOREA: 한국관광 100선과 인기 관광지를 360도 초고화질로 담은 한국관광공사 ‘Play Together in Korea’ 인천편. 애니메이션크루와 함께합니다.
 - [Feel the Rhythm of KOREA: INCHEON 필 더 리듬 오브 코리아 인천](https://www.youtube.com/watch?v=24iEAmpWn-0) — 영상 · 2021-03-21 · 출처: 한국관광공사 VISITKOREA: 앰비규어스 댄스컴퍼니와 ‘1박 2일’ 멤버들이 인천 곳곳에서 펼치는 한국관광공사 ‘Feel the Rhythm of Korea’ 인천편.
+- [One fine wedding trip to Incheon K-Drama spots [Real Life] EP3-1](https://www.youtube.com/watch?v=HxQc6OriqZw) — 영상 · 출처: 한국관광공사 VISITKOREA: 인천의 K-드라마 촬영지에서 웨딩 촬영에 나선 국제 커플의 여행기 — 한국관광공사 ‘Real Life’ EP3-1.
+- [[Viral 01. Can you imagine? You X Breathtaking Korea_Luxury Integrated Resort in Incheon]](https://www.youtube.com/watch?v=GUJeBR3wBrk) — 영상 · 출처: 한국관광공사 VISITKOREA: 인천의 럭셔리 복합리조트에서 보내는 하루 — 한국관광공사 ‘Can you imagine?’ 캠페인 영상.
+- [Escape to Korea - BETTER RUN](https://www.youtube.com/shorts/kZsCQGVKtiA) — 쇼츠 · 출처: 한국관광공사 VISITKOREA: 넷플릭스 ‘오징어 게임’ 협업 캠페인 쇼츠 — 인천 무의도 등 한국 곳곳을 달리는 탈출기 하이라이트.
 
 ## 공식 발간물 (PDF)
 - [인천관광가이드북 2026](https://www.incheontour.or.kr/assets/docs/incheon_guidebook_2026.pdf): 인천 9경, 지역별 명소, 섬 여행, 교통·숙박·안내소까지 한 권에 (2026.07)

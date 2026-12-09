@@ -389,16 +389,28 @@ window.MEDIA = {
     { id: "Aa4YS_yhUrQ", type: "short", at: "2025-07-16T01:47:26Z", dur: "PT51S",
       t: "비하인드 인천 영종도 |  #마아성 #Jaden #핸섬차 # 클린관광",
       d: "마아성·제이든·핸섬차의 영종도 클린관광 촬영 비하인드." },
-    /* ---- 추천 영상: 외부 공식 채널 영상 (YouTube 퍼가기 · 출처 표기 · 저작권은 원저작자) ---- */
+    /* ---- 추천 영상: 외부 공식 채널 영상 (YouTube 퍼가기 · 출처 표기 · 저작권은 원저작자). at·dur 미확인 시 생략 가능 ---- */
     { id: "e5-oRxq868Y", type: "video", src: "visitkorea", at: "2025-07-03T01:02:42Z", dur: "PT3M4S",
       t: "Escape to Korea – BETTER RUN #ImagineYourKorea #Netflix #squidgame",
       d: "넷플릭스 ‘오징어 게임’ 시즌3와 함께한 한국관광공사 캠페인. 인천 무의도 등 한국 곳곳을 달리는 탈출기." },
     { id: "bAPnOQD20pk", type: "video", src: "visitkorea", at: "2022-05-20T09:00:22Z", dur: "PT1M30S",
       t: "Feel the Rhythm of Korea – INCHEON",
       d: "월미도 테마파크, 강화 갯벌, 송도센트럴파크와 리조트까지 — 대한민국의 관문 인천의 매력을 이현의 ‘Just Play (Incheon)’와 함께 담은 한국관광공사 영상." },
+    { id: "4X_0Vzrdah8", type: "video", src: "visitkorea", dur: "PT3M34S",
+      t: "[Play Together in Korea - 인천 (with 애니메이션크루)]",
+      d: "한국관광 100선과 인기 관광지를 360도 초고화질로 담은 한국관광공사 ‘Play Together in Korea’ 인천편. 애니메이션크루와 함께합니다." },
     { id: "24iEAmpWn-0", type: "video", src: "visitkorea", at: "2021-03-21T10:50:15Z", dur: "PT2M20S",
       t: "Feel the Rhythm of KOREA: INCHEON 필 더 리듬 오브 코리아 인천",
-      d: "앰비규어스 댄스컴퍼니와 ‘1박 2일’ 멤버들이 인천 곳곳에서 펼치는 한국관광공사 ‘Feel the Rhythm of Korea’ 인천편." }
+      d: "앰비규어스 댄스컴퍼니와 ‘1박 2일’ 멤버들이 인천 곳곳에서 펼치는 한국관광공사 ‘Feel the Rhythm of Korea’ 인천편." },
+    { id: "HxQc6OriqZw", type: "video", src: "visitkorea", dur: "PT5M18S",
+      t: "One fine wedding trip to Incheon K-Drama spots [Real Life] EP3-1",
+      d: "인천의 K-드라마 촬영지에서 웨딩 촬영에 나선 국제 커플의 여행기 — 한국관광공사 ‘Real Life’ EP3-1." },
+    { id: "GUJeBR3wBrk", type: "video", src: "visitkorea", dur: "PT1M7S",
+      t: "[Viral 01. Can you imagine? You X Breathtaking Korea_Luxury Integrated Resort in Incheon]",
+      d: "인천의 럭셔리 복합리조트에서 보내는 하루 — 한국관광공사 ‘Can you imagine?’ 캠페인 영상." },
+    { id: "kZsCQGVKtiA", type: "short", src: "visitkorea",
+      t: "Escape to Korea - BETTER RUN",
+      d: "넷플릭스 ‘오징어 게임’ 협업 캠페인 쇼츠 — 인천 무의도 등 한국 곳곳을 달리는 탈출기 하이라이트." }
   ],
   sources: {
     visitkorea: { name: "한국관광공사 VISITKOREA", org: "한국관광공사(Korea Tourism Organization)", url: "https://www.youtube.com/channel/UChhOtjq-3QyyLmP2jv9amrg" }
