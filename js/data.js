@@ -388,7 +388,20 @@ window.MEDIA = {
       d: "영종도 여행 중 맛본 먹거리 모음." },
     { id: "Aa4YS_yhUrQ", type: "short", at: "2025-07-16T01:47:26Z", dur: "PT51S",
       t: "비하인드 인천 영종도 |  #마아성 #Jaden #핸섬차 # 클린관광",
-      d: "마아성·제이든·핸섬차의 영종도 클린관광 촬영 비하인드." }
+      d: "마아성·제이든·핸섬차의 영종도 클린관광 촬영 비하인드." },
+    /* ---- 추천 영상: 외부 공식 채널 영상 (YouTube 퍼가기 · 출처 표기 · 저작권은 원저작자) ---- */
+    { id: "e5-oRxq868Y", type: "video", src: "visitkorea", at: "2025-07-03T01:02:42Z", dur: "PT3M4S",
+      t: "Escape to Korea – BETTER RUN #ImagineYourKorea #Netflix #squidgame",
+      d: "넷플릭스 ‘오징어 게임’ 시즌3와 함께한 한국관광공사 캠페인. 인천 무의도 등 한국 곳곳을 달리는 탈출기." },
+    { id: "bAPnOQD20pk", type: "video", src: "visitkorea", at: "2022-05-20T09:00:22Z", dur: "PT1M30S",
+      t: "Feel the Rhythm of Korea – INCHEON",
+      d: "월미도 테마파크, 강화 갯벌, 송도센트럴파크와 리조트까지 — 대한민국의 관문 인천의 매력을 이현의 ‘Just Play (Incheon)’와 함께 담은 한국관광공사 영상." },
+    { id: "24iEAmpWn-0", type: "video", src: "visitkorea", at: "2021-03-21T10:50:15Z", dur: "PT2M20S",
+      t: "Feel the Rhythm of KOREA: INCHEON 필 더 리듬 오브 코리아 인천",
+      d: "앰비규어스 댄스컴퍼니와 ‘1박 2일’ 멤버들이 인천 곳곳에서 펼치는 한국관광공사 ‘Feel the Rhythm of Korea’ 인천편." }
   ],
+  sources: {
+    visitkorea: { name: "한국관광공사 VISITKOREA", org: "한국관광공사(Korea Tourism Organization)", url: "https://www.youtube.com/channel/UChhOtjq-3QyyLmP2jv9amrg" }
+  },
   images: []
 };

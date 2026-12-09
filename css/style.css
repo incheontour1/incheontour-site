@@ -825,3 +825,11 @@ a:hover>.vthumb .pl,.vthumb:hover .pl{transform:scale(1.08)}
 .admin .og-card{display:flex;gap:12px;align-items:center;margin-top:10px;background:#fff;border-radius:10px;padding:10px;border:1px solid var(--c-line)}
 .admin .og-card img{width:120px;height:63px;object-fit:cover;border-radius:8px;flex:none}
 .admin .og-card b{display:block;font-size:.9rem}.admin .og-card span{font-size:.78rem;color:var(--c-muted)}
+
+/* external (credited) videos on contents page */
+.vthumb .badge.src{background:rgba(29,71,156,.94)}
+.vcard .vsrc{font-size:.8rem;font-weight:700;color:var(--c-primary);margin-top:-4px}
+.vcap .vsrc{display:block;font-size:.78rem;font-weight:600;opacity:.85;margin-top:4px}
+.vcap .vsrc a{color:inherit;text-decoration:underline}
+.c-credit{font-size:.84rem;color:var(--c-muted);background:var(--c-bg-soft,#F4F7FC);border-left:3px solid var(--c-primary);border-radius:8px;padding:10px 14px;margin:-6px 0 18px;line-height:1.6}
+.c-credit a{color:var(--c-primary);font-weight:700;margin-left:4px;white-space:nowrap}
