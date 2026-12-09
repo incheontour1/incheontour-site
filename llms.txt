@@ -15,7 +15,7 @@
 - [인천여행](https://www.incheontour.or.kr/travel): 명소 47곳 (지역·테마 필터)
 - [여행정보](https://www.incheontour.or.kr/info): 발간물 10종 PDF, 가이드북 웹 열람, 시티투어, 관광안내소 11곳, 교통
 - [인천관광지도](https://www.incheontour.or.kr/map): 명소·안내소 인터랙티브 지도
-- [콘텐츠](https://www.incheontour.or.kr/contents): 공식 유튜브 ‘줌인천’ 영상 10편 (풀영상·쇼츠) + 한국관광공사 VISITKOREA 인천 추천 영상 7편 (출처 표기·임베드)
+- [콘텐츠](https://www.incheontour.or.kr/contents): 공식 유튜브 ‘줌인천’ 영상 10편 (풀영상·쇼츠) + 한국관광공사 VISITKOREA 인천 추천 영상 9편 (출처 표기·임베드)
 - [콜라보](https://www.incheontour.or.kr/collab): 8대 협업 분야와 제안 방법
 - [알림마당](https://www.incheontour.or.kr/news): 공지·언론보도·문의
 - [전체 본문 (llms-full.txt)](https://www.incheontour.or.kr/llms-full.txt)
@@ -145,6 +145,8 @@
 - [Feel the Rhythm of KOREA: INCHEON 필 더 리듬 오브 코리아 인천](https://www.youtube.com/watch?v=24iEAmpWn-0) — 영상 · 2021-03-21 · 출처: 한국관광공사 VISITKOREA: 앰비규어스 댄스컴퍼니와 ‘1박 2일’ 멤버들이 인천 곳곳에서 펼치는 한국관광공사 ‘Feel the Rhythm of Korea’ 인천편.
 - [One fine wedding trip to Incheon K-Drama spots [Real Life] EP3-1](https://www.youtube.com/watch?v=HxQc6OriqZw) — 영상 · 출처: 한국관광공사 VISITKOREA: 인천의 K-드라마 촬영지에서 웨딩 촬영에 나선 국제 커플의 여행기 — 한국관광공사 ‘Real Life’ EP3-1.
 - [[Viral 01. Can you imagine? You X Breathtaking Korea_Luxury Integrated Resort in Incheon]](https://www.youtube.com/watch?v=GUJeBR3wBrk) — 영상 · 출처: 한국관광공사 VISITKOREA: 인천의 럭셔리 복합리조트에서 보내는 하루 — 한국관광공사 ‘Can you imagine?’ 캠페인 영상.
+- [✈️ A new photo spot at Incheon Airport! Discover the beauty of traditional Korean lanterns ✨](https://www.youtube.com/shorts/PCF-8SbFmrE) — 쇼츠 · 2026-12-07 · 출처: 한국관광공사 VISITKOREA: 인천국제공항 제1여객터미널 밀레니엄홀 연말 특별전 — 전통 등불·십장생과 ‘호랑이와 까치’ 디지털 아트 (2026.11.2~2027.1.31, 24시간 무료 관람).
+- [Are you departing from Incheon International Airport? ✈️](https://www.youtube.com/shorts/JODJIldUWkg) — 쇼츠 · 2026-06-22 · 출처: 한국관광공사 VISITKOREA: 출국 전 인천국제공항 한국전통문화센터에서 만나는 전통 공연·전시·공예 체험 — 제1·2여객터미널과 탑승동에서 운영.
 - [Escape to Korea - BETTER RUN](https://www.youtube.com/shorts/kZsCQGVKtiA) — 쇼츠 · 출처: 한국관광공사 VISITKOREA: 넷플릭스 ‘오징어 게임’ 협업 캠페인 쇼츠 — 인천 무의도 등 한국 곳곳을 달리는 탈출기 하이라이트.
 
 ## 공식 발간물 (PDF)

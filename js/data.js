@@ -408,6 +408,12 @@ window.MEDIA = {
     { id: "GUJeBR3wBrk", type: "video", src: "visitkorea", dur: "PT1M7S",
       t: "[Viral 01. Can you imagine? You X Breathtaking Korea_Luxury Integrated Resort in Incheon]",
       d: "인천의 럭셔리 복합리조트에서 보내는 하루 — 한국관광공사 ‘Can you imagine?’ 캠페인 영상." },
+    { id: "PCF-8SbFmrE", type: "short", src: "visitkorea", at: "2026-12-07T08:00:24Z", dur: "PT11S",
+      t: "✈️ A new photo spot at Incheon Airport! Discover the beauty of traditional Korean lanterns ✨",
+      d: "인천국제공항 제1여객터미널 밀레니엄홀 연말 특별전 — 전통 등불·십장생과 ‘호랑이와 까치’ 디지털 아트 (2026.11.2~2027.1.31, 24시간 무료 관람)." },
+    { id: "JODJIldUWkg", type: "short", src: "visitkorea", at: "2026-06-22T08:00:40Z", dur: "PT21S",
+      t: "Are you departing from Incheon International Airport? ✈️",
+      d: "출국 전 인천국제공항 한국전통문화센터에서 만나는 전통 공연·전시·공예 체험 — 제1·2여객터미널과 탑승동에서 운영." },
     { id: "kZsCQGVKtiA", type: "short", src: "visitkorea",
       t: "Escape to Korea - BETTER RUN",
       d: "넷플릭스 ‘오징어 게임’ 협업 캠페인 쇼츠 — 인천 무의도 등 한국 곳곳을 달리는 탈출기 하이라이트." }
