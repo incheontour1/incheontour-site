@@ -856,3 +856,53 @@ a:hover>.vthumb .pl,.vthumb:hover .pl{transform:scale(1.08)}
 .pk-group:not(.open) .pk-sgrid>.scard:nth-child(n+11){display:none}
 .pk-more{text-align:center;margin:-34px 0 8px}
 @media (max-width:860px){.ch-nav{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;-webkit-overflow-scrolling:touch}.ch-nav .lbl{display:none}.ch-chip{flex:none;min-width:140px}.pk-more{margin-top:0}}
+
+/* 2026-12-19: admin — editor helpers + mobile card layout */
+.admin .ed-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.admin .ed-langs{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.admin .ed-hint{font-size:.78rem;color:var(--c-muted);margin-left:8px}
+.admin .npw{padding:10px 12px;border:1.5px solid var(--c-line);border-radius:10px;min-width:240px}
+.admin .atbl td.c-title{font-weight:600;word-break:keep-all;overflow-wrap:anywhere}
+.admin .act{flex-wrap:nowrap}
+.admin .act button,.admin .act .btn{white-space:nowrap}
+@media (max-width:860px){
+  /* side menu → horizontal tab strip */
+  .admin{gap:12px;min-height:0}
+  .admin .side{display:flex;flex-wrap:wrap;gap:6px;padding:8px}
+  .admin .side button,.admin .side a{flex:1 1 auto;width:auto;justify-content:center;white-space:nowrap;padding:9px 12px!important;font-size:.88rem;border-radius:10px;background:#f4f7fb}
+  .admin .side #lo,.admin .side a{background:none;border:1px solid var(--c-line);font-weight:600}
+  .admin .side a{display:flex;align-items:center;line-height:1.6}
+  .admin .side button{line-height:1.6}
+  .admin .atbl td.c-src:empty{display:none}
+  .admin .side hr{display:none}
+  .admin .main{padding:16px}
+  .admin .main h2{font-size:1.15rem}
+  .admin .kpi div{padding:12px}
+  .admin .kpi b{font-size:1.3rem}
+  /* tables → cards */
+  .admin .atbl,.admin .atbl tbody{display:block;width:100%}
+  .admin .atbl thead{display:none}
+  .admin .atbl tr{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;padding:14px 2px;border-top:1px solid var(--c-line)}
+  .admin .atbl tr:first-child{border-top:0}
+  .admin .atbl td{display:block;padding:0;border:0;width:auto!important;font-size:.82rem;color:var(--c-muted)}
+  .admin .atbl td.c-title{order:-2;flex:1 1 100%;font-size:1rem;line-height:1.45;color:var(--c-ink,#231916)}
+  .admin .atbl td.c-title a{color:inherit}
+  .admin .atbl td.c-stat{order:-3;flex:none}
+  .admin .atbl td.c-type{background:#eef3fb;color:var(--c-primary);font-weight:700;font-size:.72rem;padding:2px 8px;border-radius:999px}
+  .admin .atbl td.c-views::before{content:"조회 "}
+  .admin .atbl td.c-pin::after{content:" 고정"}
+  .admin .atbl td.c-pin.c-empty{display:none}
+  .admin .atbl td.c-who{flex:1 1 100%;font-size:.82rem!important;color:var(--c-ink,#231916)}
+  .admin .atbl td.act{flex:1 1 100%;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px;margin-top:6px}
+  .admin .atbl td.act button,.admin .atbl td.act .btn{padding:10px 0;font-size:.88rem;text-align:center;justify-content:center;border-radius:10px;width:100%}
+  .admin .atbl tr.empty{display:block}
+  .admin .atbl tr.empty td{font-size:.9rem}
+  /* editor & settings */
+  .admin .ed-grid{grid-template-columns:1fr}
+  .admin .ed-grid>div:empty{display:none}
+  .admin .ed-hint{flex:1 1 100%;margin:4px 0 0}
+  .admin .og-row{flex-direction:column}
+  .admin .og-card img{width:88px;height:48px}
+  .admin .npw{min-width:0;flex:1 1 100%}
+  .admin .editor textarea{min-height:160px}
+}
