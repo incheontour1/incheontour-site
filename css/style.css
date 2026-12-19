@@ -906,3 +906,17 @@ a:hover>.vthumb .pl,.vthumb:hover .pl{transform:scale(1.08)}
   .admin .npw{min-width:0;flex:1 1 100%}
   .admin .editor textarea{min-height:160px}
 }
+/* 2026-12-19b: admin — long URL/email never overflow (inquiry viewer, editor grid) */
+.admin .main{overflow-wrap:anywhere;word-break:keep-all}
+.admin .editor>*,.admin .ed-grid>*{min-width:0}
+.admin #iv{grid-template-columns:minmax(0,1fr)}
+.admin #iv a{word-break:break-all}
+.admin pre,.admin code{white-space:pre-wrap;word-break:break-all}
+/* 2026-12-19b: public — long URL/title never overflow on mobile */
+.press-card,.press-card h2,.pc-logo,#post,.post,.prose,.board td,.notice-grid,.pc-sum{overflow-wrap:anywhere}
+.press-card>*{min-width:0}
+@media (max-width:860px){.press-card{grid-template-columns:minmax(0,1fr)}}
+/* 2026-12-19b: long-word languages (ru/vi/es) on narrow screens */
+.stats>*{min-width:0}.stat{overflow-wrap:anywhere}
+@media (max-width:520px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{padding:18px 14px}.stat .n{font-size:1.8rem}
+  .map-tabs{flex-wrap:wrap}.map-tabs button{flex:1 1 auto;padding:9px 12px}}
